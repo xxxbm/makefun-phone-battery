@@ -12,7 +12,7 @@ DAYS_EVIDENCE = (
     "You filmed a sunset, doomscrolled through lunch, and charged "
     "me with a cable held together by hope."
 )
-SIGN_OFF = "Done."
+SIGN_OFF = "We're done."
 
 BATTERY_SPEECH = f"{CHARGE_LEFT} {DAYS_EVIDENCE} {SIGN_OFF}"
 WORD_BUDGET = 25
